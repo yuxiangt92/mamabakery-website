@@ -261,14 +261,14 @@
       <div class="sec-head">
         <span class="tag" data-i18n="contact.tag">Get in Touch</span>
         <h2 data-i18n="contact.title">Let's plan something sweet</h2>
-        <p data-i18n="contact.desc">Tell us about the birthday — we’re on vacation right now, so we’ll reply as soon as we’re back.</p>
+        <p data-i18n="contact.desc">We’re on vacation and not taking orders right now, so messaging is closed for the moment.</p>
       </div>
       <div class="c-grid">
         <div class="c-info">
           <div class="line"><span class="ic">📧</span> <a href="mailto:mamabakery.org@gmail.com">mamabakery.org@gmail.com</a></div>
           <div class="line"><span class="ic">📍</span> <span data-i18n="contact.location">West Los Angeles · pickup &amp; local delivery</span></div>
           <div class="line"><span class="ic">📅</span> <span data-i18n="contact.days">Orders: Monday–Friday only · closed weekends</span></div>
-          <p data-i18n="contact.social">Prefer social? Send us a DM — we love seeing your party themes.</p>
+          <p data-i18n="contact.social">Follow us on Instagram — we’ll announce our reopening there.</p>
           <div class="socials">
             <a href="https://www.instagram.com/mamabakery.la" title="Instagram — @mamabakery.la" aria-label="Mama Bakery on Instagram" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
@@ -279,28 +279,14 @@
             </a>
           </div>
         </div>
-        <form id="contact-form" method="POST" action="https://formspree.io/f/xlgqdvlr">
-          <input type="hidden" name="_subject" value="New cake inquiry — Mama Bakery" />
-          <p hidden aria-hidden="true"><label>Don't fill this out if you're human: <input name="_gotcha" tabindex="-1" autocomplete="off" /></label></p>
+        <!-- MESSAGING CLOSED — the contact form is switched off while we are not taking orders.
+             To reopen, restore the <form id="contact-form"> from git history (commit 437b6d7). -->
+        <div class="contact-panel">
           <div class="notice-card urgent" role="note">
             <span class="ic" aria-hidden="true">🌴</span>
-            <p data-i18n="vac.form" data-i18n-html="true"><strong>We’re on vacation — orders are paused.</strong> Our reopening date is to be announced. You’re welcome to leave a message and we’ll reply once we’re back.</p>
+            <p data-i18n="vac.form" data-i18n-html="true"><strong>Messaging is closed — we’re not taking orders right now.</strong> The online message form is switched off while we’re away. Our reopening date is to be announced — follow us on Instagram for updates.</p>
           </div>
-          <div class="notice-card" role="note">
-            <span class="ic" aria-hidden="true">📅</span>
-            <p data-i18n="notice.form" data-i18n-html="true"><strong>Please note: we only take orders Monday–Friday.</strong> We are closed on Saturday and Sunday. Messages sent over the weekend will be answered on the next weekday.</p>
-          </div>
-          <label for="cf-name" data-i18n="form.name">Your name</label>
-          <input id="cf-name" name="name" type="text" data-i18n-ph="form.name.ph" placeholder="Jane Doe" required />
-          <label for="cf-email" data-i18n="form.email">Email</label>
-          <input id="cf-email" name="email" type="email" data-i18n-ph="form.email.ph" placeholder="jane@email.com" required />
-          <label for="cf-type" data-i18n="form.type">What are we celebrating?</label>
-          <select id="cf-type" name="type"><option data-i18n="form.opt.cake">Birthday cake</option><option data-i18n="form.opt.cup">Cupcakes</option><option data-i18n="form.opt.tira">Tiramisu cups</option><option data-i18n="form.opt.mousse">Mousse cups</option><option data-i18n="form.opt.other">Something else</option></select>
-          <label for="cf-msg" data-i18n="form.msg">Tell us more</label>
-          <textarea id="cf-msg" name="message" data-i18n-ph="form.msg.ph" placeholder="Date, theme, number of guests, any allergies…"></textarea>
-          <button class="btn" type="submit" data-i18n="form.submit">Send Message</button>
-          <p id="form-status" class="form-status" role="status" aria-live="polite" hidden></p>
-        </form>
+        </div>
       </div>
     </div>
   </section>
